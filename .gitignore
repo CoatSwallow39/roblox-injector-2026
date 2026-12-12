@@ -1,0 +1,6 @@
+# j85q-6eaf5f
+*.log
+.venv/
+*.egg-info/
+vendor/
+# 2gff-8254
