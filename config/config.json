@@ -1,0 +1,15 @@
+{
+  "build": "j85q-6eaf5f",
+  "stack": [
+    "ruby",
+    "go",
+    "python"
+  ],
+  "flags": {
+    "core": true,
+    "utils": true,
+    "misc": true
+  },
+  "revision": 334,
+  "rev": "yemf-8635"
+}
